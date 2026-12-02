@@ -1,0 +1,11 @@
+config.json
+group_config.json
+*.session*
+*.db*
+*.bak
+*.env
+.env
+__pycache__/
+jokes.txt
+.cherry*
+setup_*.py

@@ -1,0 +1,13 @@
+{
+  "api_id": 0,
+  "api_hash": "YOUR_TELEGRAM_API_HASH",
+  "session_name": "cherry",
+  "gemini_key": "YOUR_GEMINI_API_KEY",
+  "gemini_backup_keys": [],
+  "admin_id": 0,
+  "creator_id": 0,
+  "group_peer": 0,
+  "update_channel_id": 0,
+  "cloudflare_account": "",
+  "cloudflare_token": ""
+}
